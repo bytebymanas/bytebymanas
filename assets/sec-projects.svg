@@ -1,19 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" font-family="'JetBrains Mono','Menlo','Consolas',monospace">
-<style>
-@keyframes flick{from{transform:scaleY(1) scaleX(1)}to{transform:scaleY(1.07) scaleX(.97) skewX(-1.6deg)}}
-.f1{animation:flick 2.9s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
-.f2{animation:flick 2.2s ease-in-out .25s infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
-.f3{animation:flick 1.6s ease-in-out .1s infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
-@keyframes glowp{0%,100%{opacity:.40;transform:scale(1)}50%{opacity:.75;transform:scale(1.07)}}
-.glow{animation:glowp 3.5s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
-@keyframes rise{0%{transform:translateY(36px);opacity:0}14%{opacity:.95}100%{transform:translateY(-200px);opacity:0}}
-.sp{animation:rise 4.2s linear infinite;transform-box:fill-box}
-@keyframes tw{0%,100%{opacity:.22}50%{opacity:.95}}
-.tw{animation:tw 3.2s ease-in-out infinite}
-@keyframes march{to{stroke-dashoffset:-44}}
-.mr{animation:march 2.2s linear infinite}
-@media (prefers-reduced-motion:reduce){.f1,.f2,.f3,.glow,.sp,.tw,.tk,.mr{animation:none}}
-</style>
-<defs><linearGradient id="hl" gradientUnits="userSpaceOnUse" x1="252" y1="0" x2="1116" y2="0"><stop offset="0" stop-color="#F97316" stop-opacity=".9"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></linearGradient><linearGradient id="sb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17120F"/><stop offset="1" stop-color="#110E0C"/></linearGradient></defs>
-<rect x="1" y="1" width="1198" height="62" rx="14" fill="url(#sb)" stroke="#292524" stroke-width="2"/><text x="30" y="41" font-size="24" font-weight="700" letter-spacing="2" fill="#F97316">//<tspan fill="#FFF7ED" dx="12">projects</tspan></text><line x1="252" y1="32" x2="1116" y2="32" stroke="url(#hl)" stroke-width="2" stroke-dasharray="10 12" class="mr"/><circle cx="1148" cy="32" r="14" fill="#F97316" opacity=".2" class="tw" style="animation-duration:2.8s"/><circle cx="1148" cy="32" r="5" fill="#FBBF24"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 32" font-family="'JetBrains Mono','Menlo','Consolas',monospace">
+<defs></defs>
+<rect x="0" y="0" width="155" height="32" rx="8" fill="#1C1714"/><text x="14" y="21" font-size="17" font-weight="700" letter-spacing="1.5" fill="#F97316">//<tspan fill="#FFF7ED" dx="10">projects</tspan></text><line x1="173" y1="16" x2="1200" y2="16" stroke="#F97316" stroke-width="1" opacity=".3"/>
 </svg>

@@ -1,17 +1,10 @@
 <!-- ============ HERO ============ -->
-<div align="center">
-
 <img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/hero.svg" alt="Manas Chhabra — ML Engineer · Deep Learning · LLM Systems" />
 
-<br/>
-
+<!-- ============ PROFILE LINKS ============ -->
 <img src="https://komarev.com/ghpvc/?username=bytebymanas&label=PROFILE+VIEWS&color=9A3412&style=for-the-badge&labelColor=1C1917" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/bytebymanas?style=for-the-badge&color=B45309&labelColor=1C1917&logo=github&logoColor=white" alt="GitHub followers" />
-<a href="https://bytebymanas.me">
-  <img src="https://img.shields.io/badge/PORTFOLIO-bytebymanas.me-C2410C?style=for-the-badge&labelColor=1C1917" alt="Portfolio — bytebymanas.me" />
-</a>
-
-</div>
+<a href="https://bytebymanas.me"><img src="https://img.shields.io/badge/PORTFOLIO-bytebymanas.me-C2410C?style=for-the-badge&labelColor=1C1917" alt="Portfolio — bytebymanas.me" /></a>
 
 <!-- ============ ABOUT ============ -->
 <img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/sec-about.svg" alt="About" />
@@ -20,12 +13,7 @@ I build intelligent systems that turn messy data into useful decisions — from 
 
 Currently pursuing **CSE (AI/ML)** at Chandigarh University and working as an **ML Intern at FlyRank**, where I help build models and insights across **30,000+ web pages**.
 
-<!-- ============ STATS ============ -->
-<div align="center">
-
 <img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/stats.svg" alt="30K+ web pages analyzed · 94.6% fake-news detection accuracy · 25 FPS real-time on CPU · 15–20 articles read daily" />
-
-</div>
 
 <!-- ============ STACK ============ -->
 <img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/sec-stack.svg" alt="Stack" />
@@ -156,26 +144,15 @@ Flags a drowsy driver live on plain CPU hardware.
 <!-- ============ ACTIVITY ============ -->
 <img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/sec-activity.svg" alt="Activity" />
 
-<div align="center">
-
 <img width="100%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/output/blue-contribution-snake.svg" />
 <sub>contribution graph · regenerated daily by GitHub Actions</sub>
 
-</div>
-
-<!-- ============ CONNECT ============ -->
-<img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/sec-connect.svg" alt="Connect" />
-
-<div align="center">
+<!-- ============ CONTACT ============ -->
+<img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/sec-connect.svg" alt="Contact" />
 
 <a href="https://bytebymanas.me"><img src="https://img.shields.io/badge/Portfolio-C2410C?style=for-the-badge&logo=firefox&logoColor=white&labelColor=1C1917" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/manas-chhabra-/"><img src="https://img.shields.io/badge/LinkedIn-9A3412?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1C1917" alt="LinkedIn" /></a>
 <a href="https://kaggle.com/algobymanas"><img src="https://img.shields.io/badge/Kaggle-B45309?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=1C1917" alt="Kaggle" /></a>
 <a href="mailto:work.maanas@gmail.com"><img src="https://img.shields.io/badge/Email-7C2D12?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1C1917" alt="Email" /></a>
 
-<br/>
-<br/>
-
 <img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/footer.svg" alt="End of readme — Manas Chhabra · bytebymanas.me" />
-
-</div>
