@@ -1,10 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 12" width="1200" height="12" role="img" aria-label="">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FB923C"/>
-      <stop offset="0.55" stop-color="#2DD4BF"/>
-      <stop offset="1" stop-color="#14B8A6" stop-opacity="0.55"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="12" rx="6" fill="url(#g)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 12" font-family="'JetBrains Mono','Menlo','Consolas',monospace">
+<style>
+@keyframes flick{from{transform:scaleY(1) scaleX(1)}to{transform:scaleY(1.07) scaleX(.97) skewX(-1.6deg)}}
+.f1{animation:flick 2.9s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.f2{animation:flick 2.2s ease-in-out .25s infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.f3{animation:flick 1.6s ease-in-out .1s infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes glowp{0%,100%{opacity:.40;transform:scale(1)}50%{opacity:.75;transform:scale(1.07)}}
+.glow{animation:glowp 3.5s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+@keyframes rise{0%{transform:translateY(36px);opacity:0}14%{opacity:.95}100%{transform:translateY(-200px);opacity:0}}
+.sp{animation:rise 4.2s linear infinite;transform-box:fill-box}
+@keyframes tw{0%,100%{opacity:.22}50%{opacity:.95}}
+.tw{animation:tw 3.2s ease-in-out infinite}
+@keyframes march{to{stroke-dashoffset:-44}}
+.mr{animation:march 2.2s linear infinite}
+@media (prefers-reduced-motion:reduce){.f1,.f2,.f3,.glow,.sp,.tw,.tk,.mr{animation:none}}
+</style>
+<defs><linearGradient id="cr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#431407"/><stop offset=".4" stop-color="#C2410C"/><stop offset=".75" stop-color="#F97316"/><stop offset="1" stop-color="#FBBF24"/></linearGradient></defs>
+<rect x="0" y="0" width="1200" height="12" rx="6" fill="url(#cr)"/>
 </svg>

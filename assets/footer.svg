@@ -1,24 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176" role="img" aria-label="End of readme — Manas Chhabra, bytebymanas.me">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#06413E"/>
-      <stop offset="0.55" stop-color="#042F2E"/>
-      <stop offset="1" stop-color="#021A19"/>
-    </linearGradient>
-    <clipPath id="card">
-      <rect width="1200" height="176" rx="24"/>
-    </clipPath>
-  </defs>
-  <g clip-path="url(#card)">
-    <rect width="1200" height="176" fill="url(#bg)"/>
-    <path d="M -600 150 Q -450 136 -300 150 T 0 150 T 300 150 T 600 150 T 900 150 T 1200 150 T 1500 150 T 1800 150 T 2100 150 L 2100 176 L -600 176 Z" fill="#2DD4BF" fill-opacity="0.08">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="18s" repeatCount="indefinite"/>
-    </path>
-    <path d="M -480 132 Q -360 120 -240 132 T 0 132 T 240 132 T 480 132 T 720 132 T 960 132 T 1200 132 T 1440 132 T 1680 132 T 1920 132" fill="none" stroke="#2DD4BF" stroke-opacity="0.3" stroke-width="2">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="-480 0" dur="13s" repeatCount="indefinite"/>
-    </path>
-    <text x="600" y="76" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="30" font-weight="700" letter-spacing="5" fill="#ECFEFF"><tspan fill="#FB923C">//</tspan><tspan dx="12">EOF</tspan></text>
-    <text x="600" y="112" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="16" letter-spacing="3" fill="#5EEAD4" fill-opacity="0.85">MANAS CHHABRA &#183; BYTEBYMANAS.ME</text>
-  </g>
-  <rect x="0.75" y="0.75" width="1198.5" height="174.5" rx="23.5" fill="none" stroke="#0F766E" stroke-opacity="0.55" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" font-family="'JetBrains Mono','Menlo','Consolas',monospace">
+<style>
+@keyframes flick{from{transform:scaleY(1) scaleX(1)}to{transform:scaleY(1.07) scaleX(.97) skewX(-1.6deg)}}
+.f1{animation:flick 2.9s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.f2{animation:flick 2.2s ease-in-out .25s infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.f3{animation:flick 1.6s ease-in-out .1s infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes glowp{0%,100%{opacity:.40;transform:scale(1)}50%{opacity:.75;transform:scale(1.07)}}
+.glow{animation:glowp 3.5s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+@keyframes rise{0%{transform:translateY(36px);opacity:0}14%{opacity:.95}100%{transform:translateY(-200px);opacity:0}}
+.sp{animation:rise 4.2s linear infinite;transform-box:fill-box}
+@keyframes tw{0%,100%{opacity:.22}50%{opacity:.95}}
+.tw{animation:tw 3.2s ease-in-out infinite}
+@keyframes march{to{stroke-dashoffset:-44}}
+.mr{animation:march 2.2s linear infinite}
+@media (prefers-reduced-motion:reduce){.f1,.f2,.f3,.glow,.sp,.tw,.tk,.mr{animation:none}}
+</style>
+<defs><radialGradient id="ht"><stop offset="0" stop-color="#F97316" stop-opacity=".16"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient><clipPath id="fc2"><rect x="0" y="0" width="1200" height="176" rx="24"/></clipPath><linearGradient id="cb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16110E"/><stop offset="1" stop-color="#0C0A09"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="174" rx="24" fill="url(#cb)" stroke="#292524" stroke-width="2"/><g clip-path="url(#fc2)"><ellipse cx="600" cy="188" rx="540" ry="76" fill="url(#ht)"/><circle cx="140" cy="150" r="3" fill="#C2410C" opacity=".5" class="tw" style="animation-duration:2.8s;animation-delay:0.0s"/><circle cx="220" cy="150" r="3" fill="#F97316" opacity=".5" class="tw" style="animation-duration:3.2s;animation-delay:0.6s"/><circle cx="300" cy="150" r="3" fill="#F97316" opacity=".5" class="tw" style="animation-duration:3.6s;animation-delay:1.2s"/><circle cx="380" cy="150" r="3" fill="#C2410C" opacity=".5" class="tw" style="animation-duration:4.0s;animation-delay:1.8s"/><circle cx="460" cy="150" r="3" fill="#F97316" opacity=".5" class="tw" style="animation-duration:4.4s;animation-delay:0.0s"/><circle cx="540" cy="150" r="3" fill="#F97316" opacity=".5" class="tw" style="animation-duration:2.8s;animation-delay:0.6s"/><circle cx="620" cy="150" r="3" fill="#C2410C" opacity=".5" class="tw" style="animation-duration:3.2s;animation-delay:1.2s"/><circle cx="700" cy="150" r="3" fill="#F97316" opacity=".5" class="tw" style="animation-duration:3.6s;animation-delay:1.8s"/><circle cx="780" cy="150" r="3" fill="#F97316" opacity=".5" class="tw" style="animation-duration:4.0s;animation-delay:0.0s"/><circle cx="860" cy="150" r="3" fill="#C2410C" opacity=".5" class="tw" style="animation-duration:4.4s;animation-delay:0.6s"/><circle cx="940" cy="150" r="3" fill="#F97316" opacity=".5" class="tw" style="animation-duration:2.8s;animation-delay:1.2s"/><circle cx="1020" cy="150" r="3" fill="#F97316" opacity=".5" class="tw" style="animation-duration:3.2s;animation-delay:1.8s"/><circle cx="1100" cy="150" r="3" fill="#C2410C" opacity=".5" class="tw" style="animation-duration:3.6s;animation-delay:0.0s"/></g><text x="600" y="80" text-anchor="middle" font-size="30" font-weight="700" letter-spacing="4" fill="#FFF7ED"><tspan fill="#F97316">//</tspan><tspan dx="12">EOF</tspan></text><text x="600" y="118" text-anchor="middle" font-size="17" letter-spacing="3" fill="#A8A29E">MANAS CHHABRA · BYTEBYMANAS.ME</text>
 </svg>
