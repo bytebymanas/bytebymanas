@@ -5,10 +5,10 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=bytebymanas&label=PROFILE+VIEWS&color=0D9488&style=for-the-badge&labelColor=021A19" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/bytebymanas?style=for-the-badge&color=0F766E&labelColor=021A19&logo=github&logoColor=white" alt="GitHub followers" />
+<img src="https://komarev.com/ghpvc/?username=bytebymanas&label=PROFILE+VIEWS&color=9A3412&style=for-the-badge&labelColor=1C1917" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/bytebymanas?style=for-the-badge&color=B45309&labelColor=1C1917&logo=github&logoColor=white" alt="GitHub followers" />
 <a href="https://bytebymanas.me">
-  <img src="https://img.shields.io/badge/PORTFOLIO-bytebymanas.me-FB923C?style=for-the-badge&labelColor=021A19" alt="Portfolio — bytebymanas.me" />
+  <img src="https://img.shields.io/badge/PORTFOLIO-bytebymanas.me-C2410C?style=for-the-badge&labelColor=1C1917" alt="Portfolio — bytebymanas.me" />
 </a>
 
 </div>
@@ -34,47 +34,47 @@ Currently pursuing **CSE (AI/ML)** at Chandigarh University and working as an **
 <tr>
 <td width="170"><b>Languages</b></td>
 <td>
-<img src="https://img.shields.io/badge/Python-0F766E?style=for-the-badge&logo=python&logoColor=white&labelColor=021A19" alt="Python" />
-<img src="https://img.shields.io/badge/C%2B%2B-14B8A6?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=021A19" alt="C++" />
-<img src="https://img.shields.io/badge/Java-2DD4BF?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=021A19" alt="Java" />
-<img src="https://img.shields.io/badge/SQL-115E59?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=021A19" alt="SQL" />
+<img src="https://img.shields.io/badge/Python-9A3412?style=for-the-badge&logo=python&logoColor=white&labelColor=1C1917" alt="Python" />
+<img src="https://img.shields.io/badge/C%2B%2B-C2410C?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=1C1917" alt="C++" />
+<img src="https://img.shields.io/badge/Java-B45309?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=1C1917" alt="Java" />
+<img src="https://img.shields.io/badge/SQL-7C2D12?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=1C1917" alt="SQL" />
 </td>
 </tr>
 
 <tr>
 <td width="170"><b>ML / DL</b></td>
 <td>
-<img src="https://img.shields.io/badge/TensorFlow-0F766E?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=021A19" alt="TensorFlow" />
-<img src="https://img.shields.io/badge/PyTorch-14B8A6?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=021A19" alt="PyTorch" />
-<img src="https://img.shields.io/badge/Scikit--learn-2DD4BF?style=for-the-badge&logo=scikitlearn&logoColor=white&labelColor=021A19" alt="Scikit-learn" />
-<img src="https://img.shields.io/badge/XGBoost-115E59?style=for-the-badge&labelColor=021A19" alt="XGBoost" />
-<img src="https://img.shields.io/badge/Pandas-0F766E?style=for-the-badge&logo=pandas&logoColor=white&labelColor=021A19" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-14B8A6?style=for-the-badge&logo=numpy&logoColor=white&labelColor=021A19" alt="NumPy" />
-<img src="https://img.shields.io/badge/OpenCV-2DD4BF?style=for-the-badge&logo=opencv&logoColor=white&labelColor=021A19" alt="OpenCV" />
+<img src="https://img.shields.io/badge/TensorFlow-9A3412?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=1C1917" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/PyTorch-C2410C?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=1C1917" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Scikit--learn-B45309?style=for-the-badge&logo=scikitlearn&logoColor=white&labelColor=1C1917" alt="Scikit-learn" />
+<img src="https://img.shields.io/badge/XGBoost-7C2D12?style=for-the-badge&labelColor=1C1917" alt="XGBoost" />
+<img src="https://img.shields.io/badge/Pandas-9A3412?style=for-the-badge&logo=pandas&logoColor=white&labelColor=1C1917" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-C2410C?style=for-the-badge&logo=numpy&logoColor=white&labelColor=1C1917" alt="NumPy" />
+<img src="https://img.shields.io/badge/OpenCV-B45309?style=for-the-badge&logo=opencv&logoColor=white&labelColor=1C1917" alt="OpenCV" />
 </td>
 </tr>
 
 <tr>
 <td width="170"><b>LLMs · RAG · Agents</b></td>
 <td>
-<img src="https://img.shields.io/badge/RAG-0F766E?style=for-the-badge&labelColor=021A19" alt="RAG" />
-<img src="https://img.shields.io/badge/Embeddings-14B8A6?style=for-the-badge&labelColor=021A19" alt="Embeddings" />
-<img src="https://img.shields.io/badge/ChromaDB-2DD4BF?style=for-the-badge&labelColor=021A19" alt="ChromaDB" />
-<img src="https://img.shields.io/badge/Ollama-115E59?style=for-the-badge&logo=ollama&logoColor=white&labelColor=021A19" alt="Ollama" />
-<img src="https://img.shields.io/badge/Qwen2.5-0F766E?style=for-the-badge&labelColor=021A19" alt="Qwen2.5" />
-<img src="https://img.shields.io/badge/CrewAI-14B8A6?style=for-the-badge&labelColor=021A19" alt="CrewAI" />
+<img src="https://img.shields.io/badge/RAG-9A3412?style=for-the-badge&labelColor=1C1917" alt="RAG" />
+<img src="https://img.shields.io/badge/Embeddings-C2410C?style=for-the-badge&labelColor=1C1917" alt="Embeddings" />
+<img src="https://img.shields.io/badge/ChromaDB-B45309?style=for-the-badge&labelColor=1C1917" alt="ChromaDB" />
+<img src="https://img.shields.io/badge/Ollama-7C2D12?style=for-the-badge&logo=ollama&logoColor=white&labelColor=1C1917" alt="Ollama" />
+<img src="https://img.shields.io/badge/Qwen2.5-9A3412?style=for-the-badge&labelColor=1C1917" alt="Qwen2.5" />
+<img src="https://img.shields.io/badge/CrewAI-C2410C?style=for-the-badge&labelColor=1C1917" alt="CrewAI" />
 </td>
 </tr>
 
 <tr>
 <td width="170"><b>Backend · Tools</b></td>
 <td>
-<img src="https://img.shields.io/badge/FastAPI-0F766E?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=021A19" alt="FastAPI" />
-<img src="https://img.shields.io/badge/PostgreSQL-14B8A6?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=021A19" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/SQLite-2DD4BF?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=021A19" alt="SQLite" />
-<img src="https://img.shields.io/badge/Git-115E59?style=for-the-badge&logo=git&logoColor=white&labelColor=021A19" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-0F766E?style=for-the-badge&logo=github&logoColor=white&labelColor=021A19" alt="GitHub" />
-<img src="https://img.shields.io/badge/Linux-14B8A6?style=for-the-badge&logo=linux&logoColor=white&labelColor=021A19" alt="Linux" />
+<img src="https://img.shields.io/badge/FastAPI-9A3412?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=1C1917" alt="FastAPI" />
+<img src="https://img.shields.io/badge/PostgreSQL-C2410C?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=1C1917" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/SQLite-B45309?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=1C1917" alt="SQLite" />
+<img src="https://img.shields.io/badge/Git-7C2D12?style=for-the-badge&logo=git&logoColor=white&labelColor=1C1917" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-9A3412?style=for-the-badge&logo=github&logoColor=white&labelColor=1C1917" alt="GitHub" />
+<img src="https://img.shields.io/badge/Linux-C2410C?style=for-the-badge&logo=linux&logoColor=white&labelColor=1C1917" alt="Linux" />
 </td>
 </tr>
 </table>
@@ -88,7 +88,7 @@ Currently pursuing **CSE (AI/ML)** at Chandigarh University and working as an **
 
 <img width="100%" src="assets/card-rule.svg" alt="" />
 
-### 🧠 Yukti AI
+### Yukti AI
 **Socratic DSA mentor, fully local**
 
 Guides you to the answer with questions instead of handing it over.
@@ -104,7 +104,7 @@ Guides you to the answer with questions instead of handing it over.
 
 <img width="100%" src="assets/card-rule.svg" alt="" />
 
-### 📰 Sift AI
+### Sift AI
 **Agentic news curation pipeline**
 
 Reads 15–20+ articles a day and keeps only what’s worth your time.
@@ -123,7 +123,7 @@ Reads 15–20+ articles a day and keeps only what’s worth your time.
 
 <img width="100%" src="assets/card-rule.svg" alt="" />
 
-### 📉 Fake News Detector
+### Fake News Detector
 **Deep learning text classifier**
 
 Separates fake from legitimate news using sequence models.
@@ -138,7 +138,7 @@ Separates fake from legitimate news using sequence models.
 
 <img width="100%" src="assets/card-rule.svg" alt="" />
 
-### 😴 Driver Drowsiness Detection
+### Driver Drowsiness Detection
 **Real-time edge vision, no GPU**
 
 Flags a drowsy driver live on plain CPU hardware.
@@ -168,10 +168,10 @@ Flags a drowsy driver live on plain CPU hardware.
 
 <div align="center">
 
-<a href="https://bytebymanas.me"><img src="https://img.shields.io/badge/Portfolio-FB923C?style=for-the-badge&logo=firefox&logoColor=white&labelColor=021A19" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/manas-chhabra-/"><img src="https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=021A19" alt="LinkedIn" /></a>
-<a href="https://kaggle.com/algobymanas"><img src="https://img.shields.io/badge/Kaggle-14B8A6?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=021A19" alt="Kaggle" /></a>
-<a href="mailto:work.maanas@gmail.com"><img src="https://img.shields.io/badge/Email-115E59?style=for-the-badge&logo=gmail&logoColor=white&labelColor=021A19" alt="Email" /></a>
+<a href="https://bytebymanas.me"><img src="https://img.shields.io/badge/Portfolio-C2410C?style=for-the-badge&logo=firefox&logoColor=white&labelColor=1C1917" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/manas-chhabra-/"><img src="https://img.shields.io/badge/LinkedIn-9A3412?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1C1917" alt="LinkedIn" /></a>
+<a href="https://kaggle.com/algobymanas"><img src="https://img.shields.io/badge/Kaggle-B45309?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=1C1917" alt="Kaggle" /></a>
+<a href="mailto:work.maanas@gmail.com"><img src="https://img.shields.io/badge/Email-7C2D12?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1C1917" alt="Email" /></a>
 
 <br/>
 <br/>

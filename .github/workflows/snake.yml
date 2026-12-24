@@ -1,4 +1,4 @@
-name: Generate reef contribution snake
+name: Generate ember contribution snake
 
 on:
   push:
@@ -22,7 +22,7 @@ jobs:
           github_user_name: bytebymanas
           github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
-            dist/blue-contribution-snake.svg?palette=github-dark&color_snake=#2DD4BF&color_dots=#134E4A,#0F766E,#14B8A6,#5EEAD4,#FB923C
+            dist/blue-contribution-snake.svg?palette=github-dark&color_snake=#F97316&color_dots=#1C1917,#7C2D12,#C2410C,#F97316,#FBBF24
 
       - name: Publish snake
         uses: crazy-max/ghaction-github-pages@v4
