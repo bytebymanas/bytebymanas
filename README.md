@@ -13,8 +13,6 @@ I build intelligent systems that turn messy data into useful decisions — from 
 
 Currently pursuing **CSE (AI/ML)** at Chandigarh University and working as an **ML Intern at FlyRank**, where I help build models and insights across **30,000+ web pages**.
 
-<img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/stats.svg" alt="30K+ web pages analyzed · 94.6% fake-news detection accuracy · 25 FPS real-time on CPU · 15–20 articles read daily" />
-
 <!-- ============ STACK ============ -->
 <img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/sec-stack.svg" alt="Stack" />
 
