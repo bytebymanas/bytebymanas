@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 156" width="1200" height="156" role="img" aria-label="Stats: 30K plus web pages analyzed, 94.6 percent fake-news accuracy, 25 FPS real-time on CPU, 15 to 20 articles read daily">
+  <rect x="0.75" y="0.75" width="1198.5" height="154.5" rx="16" fill="#042F2E" stroke="#0F766E" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="138" y="32" width="24" height="3" rx="1.5" fill="#FB923C"/>
+  <text x="150" y="88" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#5EEAD4">30K<tspan fill="#FB923C" font-size="26" dx="3">+</tspan></text>
+  <text x="150" y="120" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#99F6E4">WEB PAGES ANALYZED</text>
+  <line x1="300" y1="32" x2="300" y2="126" stroke="#0F766E" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="438" y="32" width="24" height="3" rx="1.5" fill="#FB923C"/>
+  <text x="450" y="88" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#5EEAD4">94.6<tspan fill="#FB923C" font-size="26" dx="3">%</tspan></text>
+  <text x="450" y="120" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#99F6E4">FAKE-NEWS ACCURACY</text>
+  <line x1="600" y1="32" x2="600" y2="126" stroke="#0F766E" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="738" y="32" width="24" height="3" rx="1.5" fill="#FB923C"/>
+  <text x="750" y="88" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#5EEAD4">25<tspan fill="#FB923C" font-size="26" dx="10">FPS</tspan></text>
+  <text x="750" y="120" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#99F6E4">REAL-TIME ON CPU</text>
+  <line x1="900" y1="32" x2="900" y2="126" stroke="#0F766E" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="1038" y="32" width="24" height="3" rx="1.5" fill="#FB923C"/>
+  <text x="1050" y="88" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#5EEAD4">15–20<tspan fill="#FB923C" font-size="26" dx="3">+</tspan></text>
+  <text x="1050" y="120" text-anchor="middle" font-family="SFMono-Regular, Menlo, Consolas, 'Courier New', monospace" font-size="15" letter-spacing="2" fill="#99F6E4">ARTICLES READ DAILY</text>
+</svg>
