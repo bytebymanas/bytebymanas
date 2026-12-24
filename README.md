@@ -1,7 +1,7 @@
 <!-- ============ HERO ============ -->
 <div align="center">
 
-<img width="100%" src="assets/hero.svg" alt="Manas Chhabra — ML Engineer · Deep Learning · LLM Systems" />
+<img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/hero.svg" alt="Manas Chhabra — ML Engineer · Deep Learning · LLM Systems" />
 
 <br/>
 
@@ -14,7 +14,7 @@
 </div>
 
 <!-- ============ ABOUT ============ -->
-<img width="100%" src="assets/sec-about.svg" alt="About" />
+<img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/sec-about.svg" alt="About" />
 
 I build intelligent systems that turn messy data into useful decisions — from **deep learning models** and **NLP pipelines** to **RAG systems**, **vector search**, **local LLMs**, and **multi-agent workflows**.
 
@@ -23,12 +23,12 @@ Currently pursuing **CSE (AI/ML)** at Chandigarh University and working as an **
 <!-- ============ STATS ============ -->
 <div align="center">
 
-<img width="100%" src="assets/stats.svg" alt="30K+ web pages analyzed · 94.6% fake-news detection accuracy · 25 FPS real-time on CPU · 15–20 articles read daily" />
+<img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/stats.svg" alt="30K+ web pages analyzed · 94.6% fake-news detection accuracy · 25 FPS real-time on CPU · 15–20 articles read daily" />
 
 </div>
 
 <!-- ============ STACK ============ -->
-<img width="100%" src="assets/sec-stack.svg" alt="Stack" />
+<img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/sec-stack.svg" alt="Stack" />
 
 <table>
 <tr>
@@ -80,13 +80,13 @@ Currently pursuing **CSE (AI/ML)** at Chandigarh University and working as an **
 </table>
 
 <!-- ============ PROJECTS ============ -->
-<img width="100%" src="assets/sec-projects.svg" alt="Projects" />
+<img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/sec-projects.svg" alt="Projects" />
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img width="100%" src="assets/card-rule.svg" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/card-rule.svg" alt="" />
 
 ### Yukti AI
 **Socratic DSA mentor, fully local**
@@ -102,7 +102,7 @@ Guides you to the answer with questions instead of handing it over.
 </td>
 <td width="50%" valign="top">
 
-<img width="100%" src="assets/card-rule.svg" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/card-rule.svg" alt="" />
 
 ### Sift AI
 **Agentic news curation pipeline**
@@ -121,7 +121,7 @@ Reads 15–20+ articles a day and keeps only what’s worth your time.
 <tr>
 <td width="50%" valign="top">
 
-<img width="100%" src="assets/card-rule.svg" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/card-rule.svg" alt="" />
 
 ### Fake News Detector
 **Deep learning text classifier**
@@ -136,7 +136,7 @@ Separates fake from legitimate news using sequence models.
 </td>
 <td width="50%" valign="top">
 
-<img width="100%" src="assets/card-rule.svg" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/card-rule.svg" alt="" />
 
 ### Driver Drowsiness Detection
 **Real-time edge vision, no GPU**
@@ -154,7 +154,7 @@ Flags a drowsy driver live on plain CPU hardware.
 </table>
 
 <!-- ============ ACTIVITY ============ -->
-<img width="100%" src="assets/sec-activity.svg" alt="Activity" />
+<img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/sec-activity.svg" alt="Activity" />
 
 <div align="center">
 
@@ -164,7 +164,7 @@ Flags a drowsy driver live on plain CPU hardware.
 </div>
 
 <!-- ============ CONNECT ============ -->
-<img width="100%" src="assets/sec-connect.svg" alt="Connect" />
+<img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/sec-connect.svg" alt="Connect" />
 
 <div align="center">
 
@@ -176,6 +176,6 @@ Flags a drowsy driver live on plain CPU hardware.
 <br/>
 <br/>
 
-<img width="100%" src="assets/footer.svg" alt="End of readme — Manas Chhabra · bytebymanas.me" />
+<img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/footer.svg" alt="End of readme — Manas Chhabra · bytebymanas.me" />
 
 </div>
