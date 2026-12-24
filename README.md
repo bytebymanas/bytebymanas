@@ -143,7 +143,6 @@ Flags a drowsy driver live on plain CPU hardware.
 <img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/sec-activity.svg" alt="Activity" />
 
 <img width="100%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/output/blue-contribution-snake.svg" />
-<sub>contribution graph · regenerated daily by GitHub Actions</sub>
 
 <!-- ============ CONTACT ============ -->
 <img width="100%" src="https://raw.githubusercontent.com/bytebymanas/bytebymanas/main/assets/sec-connect.svg" alt="Contact" />
